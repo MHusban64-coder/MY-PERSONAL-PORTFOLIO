@@ -48,10 +48,16 @@ padding: 0;
     background-color: lightgray;
     color:var(--primary-color);
 }
+#list>ul>li>a{
+
+   text-decoration: none;
+   /* color: white; */
+
+}
 #but{
     padding: 10px 20px;
     border-radius: 7px;
-    color: white;
+    /* color: white; */
     border-width: none;
     border-style: none;
     background-color:var(--primary-color) ;
@@ -62,6 +68,12 @@ padding: 0;
     border: none;
     width: 180px;
   height: 60px;
+  text-decoration: none;
+  
+}
+#but>a{
+   color: white;
+   text-decoration: none;
 }
  /*nav bar completed Time taken 3hours  */
 
@@ -163,3 +175,48 @@ padding: 0;
     font-weight: bold;
  }
 /* cards */
+.cards{
+   width: 380px;
+   height: 450px;
+   border: 2px solid;
+   margin: 20px;
+   border-radius: 10px;
+   display: inline-block;
+}
+.c1{
+   width: 100%;
+   height: 50%;
+}
+.text1{
+height: 50%;
+}
+.text1>p{
+   size: 8px;
+}
+#g1{
+   width: 150px;
+   height: 70px;
+border-radius: 10px;
+background-color: var(--primary-color);
+}
+#g1>a{
+   text-decoration: none;
+   color: white;
+
+}
+#hy{
+   text-align: center;
+}
+/* footer */
+footer{
+   background-color: black;
+   color: white;
+   text-align: center;
+   width: 100%;
+   height: 300px;
+   margin-top: 100px;
+
+}
+footer>h1,h2{
+   padding: 70px;
+}

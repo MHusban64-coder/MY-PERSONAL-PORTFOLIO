@@ -1,0 +1,36 @@
+body{
+    background-color: rgb(151, 10, 244);
+}
+div{
+    /* text-align: center; */
+    margin: 330px 330px 330px 330px;
+    width: 700px;
+    height: auto;
+    background-color: white;
+    border-radius:50px;
+}
+div>table{
+    text-align: center;
+    width: 100%;
+}
+h1{
+   text-align: center;
+   size: 600px;
+   color: rgb(151, 10, 244);
+}
+input{
+    width: 60%;
+    height: 30px;
+}
+#ppp{
+    height: 80px;
+}
+button{
+    width: 70px;
+    height: 40px;
+    border-radius:20px;
+    color: rgb(151, 10, 244);
+    text-decoration: none;
+    font-weight: bolder;
+    text-align: center;
+}
