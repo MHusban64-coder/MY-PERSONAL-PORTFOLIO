@@ -189,10 +189,16 @@ padding: 0;
 }
 .text1{
 height: 50%;
+padding: 10px 20px;
 }
 .text1>p{
    size: 8px;
+
 }
+/* .text1 > h4 {
+    margin-top: 5px;
+    font-size: 16px; 
+} */
 #g1{
    width: 150px;
    height: 70px;
@@ -208,15 +214,18 @@ background-color: var(--primary-color);
    text-align: center;
 }
 /* footer */
+
 footer{
    background-color: black;
    color: white;
    text-align: center;
    width: 100%;
    height: 300px;
-   margin-top: 100px;
-
+   margin-top: 30px;
 }
-footer>h1,h2{
-   padding: 70px;
+footer>h1,h3{
+ margin: 20px;
 }
+/* footer>h3>p{
+   size: 20px;
+} */
